@@ -308,6 +308,10 @@ oc get routes -n llama-stack-rag
 
 For detailed post-installation verification, configuration options, and usage instructions, see the [complete OpenShift deployment guide](docs/openshift_setup_guide.md).
 
+### IBM Cloud ROKS Deployment
+
+See [docs/ibm-cloud-roks-deployment.md](docs/ibm-cloud-roks-deployment.md) for a CPU-only deployment guide tested on IBM Cloud ROKS.
+
 ### Local Deployment
 
 For local development and testing, see the [Local Setup Guide](docs/local_setup_guide.md).
